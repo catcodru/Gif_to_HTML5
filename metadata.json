@@ -1,0 +1,6 @@
+{
+  "name": "AdfoxKit — Сборщик HTML5-баннеров из GIF",
+  "description": "Standalone-приложение для автоматической конвертации GIF в HTML5-баннеры для Adfox, Яндекс Директ, Google Ads, VK Реклама и AdRiver с оптимизацией веса, валидацией и экспортом ZIP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
